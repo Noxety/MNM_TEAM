@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="800" viewBox="0 0 640 800" role="img" aria-label="Illustrated portrait of Rhea Kapoor">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#141118"/>
+      <stop offset=".58" stop-color="#090b10"/>
+      <stop offset="1" stop-color="#17140b"/>
+    </linearGradient>
+    <radialGradient id="glow" cx=".5" cy=".36" r=".55">
+      <stop offset="0" stop-color="#d7dbe5" stop-opacity=".18"/>
+      <stop offset=".55" stop-color="#ffb020" stop-opacity=".1"/>
+      <stop offset="1" stop-color="#000" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="blazer" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2a2b33"/>
+      <stop offset="1" stop-color="#14151b"/>
+    </linearGradient>
+    <filter id="soft"><feGaussianBlur stdDeviation="38"/></filter>
+    <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse">
+      <rect width="4" height="1" fill="#ffffff" opacity=".025"/>
+    </pattern>
+  </defs>
+  <rect width="640" height="800" fill="url(#bg)"/>
+  <rect width="640" height="800" fill="url(#glow)"/>
+  <circle cx="320" cy="335" r="220" fill="#ffb020" opacity=".045" filter="url(#soft)"/>
+  <g fill="none" stroke="#d7dbe5" stroke-opacity=".18">
+    <circle cx="320" cy="345" r="252"/>
+    <path d="M68 345h44M528 345h44M320 93v38M320 559v38"/>
+  </g>
+  <g stroke="#ffffff" stroke-opacity=".05">
+    <path d="M0 160H640M0 320H640M0 480H640M0 640H640"/>
+    <path d="M160 0V800M320 0V800M480 0V800"/>
+  </g>
+  <g>
+    <path d="M103 800c10-152 69-230 165-250h104c96 20 155 98 165 250Z" fill="url(#blazer)"/>
+    <path d="M262 552h116v109c-24 26-92 26-116 0Z" fill="#c48b63"/>
+    <path d="M274 575h92l33 115-37 110h-84l-37-110Z" fill="#e9e2d5"/>
+    <path d="M320 576v224" stroke="#c9c0b1" stroke-width="3"/>
+    <ellipse cx="320" cy="342" rx="114" ry="141" fill="#d09a70"/>
+    <path d="M200 330c-8-104 47-179 120-179 77 0 135 76 123 188-28-6-53-30-69-68-46 26-107 33-155 28-7 19-14 30-19 31Z" fill="#19151a"/>
+    <path d="M204 317c-7 98 0 184 20 258-25-4-43-20-51-47-13-43-9-119 2-173Z" fill="#19151a"/>
+    <path d="M436 317c7 98 0 184-20 258 25-4 43-20 51-47 13-43 9-119-2-173Z" fill="#19151a"/>
+    <path d="M237 333c11-12 28-12 39 0M362 333c11-12 28-12 39 0" fill="none" stroke="#2a201d" stroke-width="6" stroke-linecap="round"/>
+    <g fill="#2a201d">
+      <ellipse cx="259" cy="353" rx="8" ry="9"/>
+      <ellipse cx="380" cy="353" rx="8" ry="9"/>
+    </g>
+    <path d="M318 371c-1 16-7 28-16 37 9 5 19 7 29 5" fill="none" stroke="#a36e49" stroke-width="6" stroke-linecap="round"/>
+    <path d="M284 431c23 18 49 18 74 0" fill="none" stroke="#8c4a43" stroke-width="7" stroke-linecap="round"/>
+    <g transform="translate(445 575)">
+      <path d="M0 24h104v48c0 28-21 46-52 46S0 100 0 72Z" fill="#0e1116" stroke="#ffb020" stroke-opacity=".5" stroke-width="3"/>
+      <path d="M104 38h10c14 0 14 30 0 30h-10" fill="none" stroke="#ffb020" stroke-opacity=".5" stroke-width="5"/>
+      <path d="M22 8c15-14 43-16 61-5" fill="none" stroke="#ffffff" stroke-opacity=".25" stroke-width="3" stroke-linecap="round"/>
+    </g>
+    <g transform="translate(174 576)">
+      <rect x="0" y="20" width="108" height="70" rx="9" fill="#0e1115" stroke="#ffffff" stroke-opacity=".18" stroke-width="3"/>
+      <path d="M54 20V0" stroke="#ffb020" stroke-opacity=".6" stroke-width="3"/>
+      <rect x="32" y="0" width="44" height="24" rx="4" fill="#21242b" stroke="#ffffff" stroke-opacity=".15"/>
+      <text x="54" y="63" fill="#ffb020" fill-opacity=".8" font-family="Consolas, monospace" font-size="26" text-anchor="middle">R.K.</text>
+    </g>
+  </g>
+  <g fill="#d7dbe5" font-family="Consolas, 'Courier New', monospace" font-size="13" letter-spacing="3">
+    <text x="52" y="72">BLAMEVERSE / PERSONNEL FILE</text>
+    <text x="588" y="72" text-anchor="end">BV-008</text>
+  </g>
+  <g font-family="'Segoe UI', Arial, sans-serif">
+    <text x="52" y="735" fill="#f5f6f8" font-size="34" font-weight="700" letter-spacing="-1">RHEA KAPOOR</text>
+    <text x="52" y="763" fill="#9ba0ab" font-size="14" letter-spacing="1.6">PRODUCT &amp; OPERATIONS INTERN</text>
+  </g>
+  <rect width="640" height="800" fill="url(#scan)"/>
+  <rect x="20" y="20" width="600" height="760" rx="26" fill="none" stroke="#ffffff" stroke-opacity=".12"/>
+  <path d="M20 760h134M486 20h134" stroke="#d7dbe5" stroke-opacity=".55" stroke-width="2"/>
+</svg>

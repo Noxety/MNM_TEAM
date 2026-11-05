@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="800" viewBox="0 0 640 800" role="img" aria-label="Illustrated portrait of Kenji Watanabe">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1a1308"/>
+      <stop offset=".58" stop-color="#090b10"/>
+      <stop offset="1" stop-color="#101719"/>
+    </linearGradient>
+    <radialGradient id="glow" cx=".5" cy=".36" r=".55">
+      <stop offset="0" stop-color="#ffb020" stop-opacity=".25"/>
+      <stop offset=".55" stop-color="#ff5c8a" stop-opacity=".09"/>
+      <stop offset="1" stop-color="#000" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="shirt" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2b2521"/>
+      <stop offset="1" stop-color="#141210"/>
+    </linearGradient>
+    <filter id="soft"><feGaussianBlur stdDeviation="38"/></filter>
+    <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse">
+      <rect width="4" height="1" fill="#ffffff" opacity=".025"/>
+    </pattern>
+  </defs>
+  <rect width="640" height="800" fill="url(#bg)"/>
+  <rect width="640" height="800" fill="url(#glow)"/>
+  <circle cx="320" cy="335" r="220" fill="#ffb020" opacity=".06" filter="url(#soft)"/>
+  <g fill="none" stroke="#ffb020" stroke-opacity=".2">
+    <circle cx="320" cy="345" r="252"/>
+    <path d="M68 345h44M528 345h44M320 93v38M320 559v38"/>
+  </g>
+  <g stroke="#ffffff" stroke-opacity=".05">
+    <path d="M0 160H640M0 320H640M0 480H640M0 640H640"/>
+    <path d="M160 0V800M320 0V800M480 0V800"/>
+  </g>
+  <g>
+    <path d="M104 800c11-154 69-232 165-250h102c96 18 154 96 165 250Z" fill="url(#shirt)"/>
+    <path d="M264 552h112v108c-23 26-89 26-112 0Z" fill="#b17b54"/>
+    <path d="M252 603c25-23 46-32 68-32s43 9 68 32l-22 82H274Z" fill="#1b1917"/>
+    <ellipse cx="320" cy="342" rx="119" ry="143" fill="#c98c61"/>
+    <path d="M194 329c-5-107 49-180 126-180 80 0 136 73 126 185-19-17-37-41-48-69-47 20-103 25-155 20-11 26-27 41-49 44Z" fill="#16151a"/>
+    <path d="M212 246c38-12 74-34 103-61 31 31 64 51 99 61-52 19-128 21-202 0Z" fill="#16151a"/>
+    <path d="M238 333c11-12 28-12 39 0M363 333c11-12 28-12 39 0" fill="none" stroke="#221c1a" stroke-width="6" stroke-linecap="round"/>
+    <g fill="none" stroke="#221c1a" stroke-width="5">
+      <rect x="231" y="330" width="62" height="46" rx="18" fill="#fffff5" fill-opacity=".08"/>
+      <rect x="347" y="330" width="62" height="46" rx="18" fill="#fffff5" fill-opacity=".08"/>
+      <path d="M293 348h54"/>
+    </g>
+    <g fill="#221c1a">
+      <circle cx="262" cy="352" r="7"/>
+      <circle cx="378" cy="352" r="7"/>
+    </g>
+    <path d="M318 370c-1 17-7 28-17 37 10 6 20 8 30 6" fill="none" stroke="#956140" stroke-width="6" stroke-linecap="round"/>
+    <path d="M283 431c26 13 53 12 76-3" fill="none" stroke="#743c35" stroke-width="7" stroke-linecap="round"/>
+    <g transform="translate(438 500)">
+      <circle cx="58" cy="58" r="53" fill="#0e1115" stroke="#ffb020" stroke-opacity=".7" stroke-width="6"/>
+      <circle cx="58" cy="58" r="35" fill="#ffb020" fill-opacity=".08"/>
+      <path d="M154 154l-52-52" stroke="#ffb020" stroke-width="18" stroke-linecap="round" opacity=".75"/>
+      <path d="M40 45c9-12 24-19 38-19" fill="none" stroke="#ffffff" stroke-opacity=".4" stroke-width="4" stroke-linecap="round"/>
+    </g>
+    <g transform="translate(154 574)">
+      <rect width="112" height="88" rx="14" fill="#10120f" stroke="#ffb020" stroke-opacity=".4"/>
+      <path d="M16 24h42M16 42h67M16 60h50" stroke="#ffb020" stroke-opacity=".65" stroke-width="4" stroke-linecap="round"/>
+      <circle cx="92" cy="24" r="5" fill="#ff5c8a"/>
+    </g>
+  </g>
+  <g fill="#ffb020" font-family="Consolas, 'Courier New', monospace" font-size="13" letter-spacing="3">
+    <text x="52" y="72">BLAMEVERSE / PERSONNEL FILE</text>
+    <text x="588" y="72" text-anchor="end">BV-005</text>
+  </g>
+  <g font-family="'Segoe UI', Arial, sans-serif">
+    <text x="52" y="735" fill="#f5f6f8" font-size="34" font-weight="700" letter-spacing="-1">KENJI WATANABE</text>
+    <text x="52" y="763" fill="#9ba0ab" font-size="14" letter-spacing="1.6">SENIOR QA ENGINEER</text>
+  </g>
+  <rect width="640" height="800" fill="url(#scan)"/>
+  <rect x="20" y="20" width="600" height="760" rx="26" fill="none" stroke="#ffffff" stroke-opacity=".12"/>
+  <path d="M20 760h134M486 20h134" stroke="#ffb020" stroke-opacity=".55" stroke-width="2"/>
+</svg>

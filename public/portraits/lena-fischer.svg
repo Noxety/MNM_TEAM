@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="800" viewBox="0 0 640 800" role="img" aria-label="Illustrated portrait of Lena Fischer">
+  <defs>
+    <linearGradient id="bg" x1="1" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#08171d"/>
+      <stop offset=".58" stop-color="#090b11"/>
+      <stop offset="1" stop-color="#130d1d"/>
+    </linearGradient>
+    <radialGradient id="glow" cx=".5" cy=".35" r=".55">
+      <stop offset="0" stop-color="#55e6ff" stop-opacity=".27"/>
+      <stop offset=".55" stop-color="#8b5cf6" stop-opacity=".12"/>
+      <stop offset="1" stop-color="#000" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="jacket" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1c2731"/>
+      <stop offset="1" stop-color="#0e141a"/>
+    </linearGradient>
+    <filter id="soft"><feGaussianBlur stdDeviation="38"/></filter>
+    <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse">
+      <rect width="4" height="1" fill="#ffffff" opacity=".025"/>
+    </pattern>
+  </defs>
+  <rect width="640" height="800" fill="url(#bg)"/>
+  <rect width="640" height="800" fill="url(#glow)"/>
+  <circle cx="320" cy="335" r="220" fill="#55e6ff" opacity=".06" filter="url(#soft)"/>
+  <g fill="none" stroke="#55e6ff" stroke-opacity=".2">
+    <circle cx="320" cy="345" r="252"/>
+    <path d="M68 345h44M528 345h44M320 93v38M320 559v38"/>
+  </g>
+  <g stroke="#ffffff" stroke-opacity=".05">
+    <path d="M0 160H640M0 320H640M0 480H640M0 640H640"/>
+    <path d="M160 0V800M320 0V800M480 0V800"/>
+  </g>
+  <g>
+    <path d="M102 800c11-155 70-233 165-251h106c95 18 154 96 165 251Z" fill="url(#jacket)"/>
+    <path d="M262 551h116v110c-24 26-92 26-116 0Z" fill="#dbb28f"/>
+    <path d="M251 605c26-24 49-34 69-34s43 10 69 34l-25 93H276Z" fill="#111820"/>
+    <path d="M247 638h146" stroke="#55e6ff" stroke-opacity=".45" stroke-width="4"/>
+    <ellipse cx="320" cy="340" rx="116" ry="142" fill="#e3b894"/>
+    <path d="M195 335c-10-105 47-184 123-184 79 0 139 76 128 188-27-17-51-52-64-91-44 23-105 31-155 24-9 28-20 47-32 63Z" fill="#d7b676"/>
+    <path d="M207 270c28-57 87-91 151-75 30 7 55 22 72 44-54-14-115-2-162 25-26 15-45 19-61 6Z" fill="#e7ca91"/>
+    <path d="M186 312c18 82 9 174-26 257 38-3 65-20 82-48 14-24 19-54 16-89Z" fill="#d7b676"/>
+    <path d="M456 312c-18 82-9 174 26 257-38-3-65-20-82-48-14-24-19-54-16-89Z" fill="#d7b676"/>
+    <path d="M238 333c11-12 28-12 39 0M363 333c11-12 28-12 39 0" fill="none" stroke="#3c2e24" stroke-width="6" stroke-linecap="round"/>
+    <g fill="none" stroke="#2d2520" stroke-width="5">
+      <rect x="229" y="329" width="64" height="48" rx="16" fill="#ffffff" fill-opacity=".06"/>
+      <rect x="347" y="329" width="64" height="48" rx="16" fill="#ffffff" fill-opacity=".06"/>
+      <path d="M293 349h54"/>
+    </g>
+    <g fill="#2d2520">
+      <circle cx="261" cy="352" r="7"/>
+      <circle cx="379" cy="352" r="7"/>
+    </g>
+    <path d="M318 371c-1 16-8 28-17 37 10 5 20 7 30 5" fill="none" stroke="#b88562" stroke-width="6" stroke-linecap="round"/>
+    <path d="M284 431c24 19 51 19 76-1" fill="none" stroke="#96524b" stroke-width="7" stroke-linecap="round"/>
+    <g transform="translate(430 570)">
+      <rect width="118" height="78" rx="14" fill="#0c1218" stroke="#55e6ff" stroke-opacity=".5" stroke-width="3"/>
+      <path d="M17 22h84M17 41h50M17 60h68" stroke="#55e6ff" stroke-opacity=".7" stroke-width="4" stroke-linecap="round"/>
+      <circle cx="100" cy="22" r="4" fill="#c8ff3d"/>
+    </g>
+    <g transform="translate(161 574)">
+      <path d="M0 0h105v62c0 30-24 50-52 50S0 92 0 62Z" fill="#0a1016" stroke="#55e6ff" stroke-opacity=".5" stroke-width="3"/>
+      <path d="M14-8v-25c0-36 21-58 39-58s39 22 39 58V-8" fill="none" stroke="#55e6ff" stroke-opacity=".55" stroke-width="7"/>
+    </g>
+  </g>
+  <g fill="#55e6ff" font-family="Consolas, 'Courier New', monospace" font-size="13" letter-spacing="3">
+    <text x="52" y="72">BLAMEVERSE / PERSONNEL FILE</text>
+    <text x="588" y="72" text-anchor="end">BV-006</text>
+  </g>
+  <g font-family="'Segoe UI', Arial, sans-serif">
+    <text x="52" y="735" fill="#f5f6f8" font-size="34" font-weight="700" letter-spacing="-1">LENA FISCHER</text>
+    <text x="52" y="763" fill="#9ba0ab" font-size="14" letter-spacing="1.6">PLATFORM &amp; DEVOPS LEAD</text>
+  </g>
+  <rect width="640" height="800" fill="url(#scan)"/>
+  <rect x="20" y="20" width="600" height="760" rx="26" fill="none" stroke="#ffffff" stroke-opacity=".12"/>
+  <path d="M20 760h134M486 20h134" stroke="#55e6ff" stroke-opacity=".55" stroke-width="2"/>
+</svg>

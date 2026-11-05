@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="800" viewBox="0 0 640 800" role="img" aria-label="Illustrated portrait of Phyu Mar Win">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1a1020"/>
+      <stop offset="1" stop-color="#07080b"/>
+    </linearGradient>
+    <radialGradient id="glow" cx=".5" cy=".35" r=".5">
+      <stop offset="0" stop-color="#ff5c8a" stop-opacity=".3"/>
+      <stop offset="1" stop-color="#000" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="640" height="800" fill="url(#bg)"/>
+  <rect width="640" height="800" fill="url(#glow)"/>
+  <!-- shoulders -->
+  <path d="M100 800 L190 560 Q320 500 450 560 L540 800 Z" fill="#232733"/>
+  <path d="M230 560 L320 610 L410 560 L380 520 L320 545 L260 520 Z" fill="#ff5c8a" opacity="0.2"/>
+  <!-- neck -->
+  <rect x="288" y="435" width="64" height="85" rx="20" fill="#d9b99b"/>
+  <!-- face -->
+  <ellipse cx="320" cy="325" rx="108" ry="142" fill="#d9b99b"/>
+  <!-- messy long hair -->
+  <path d="M205 285 Q190 170 260 150 Q310 140 340 160 Q390 145 430 185 Q455 220 440 300 Q445 430 420 570 Q400 610 380 590 Q400 450 405 330 Q410 260 385 215 Q320 190 255 215 Q225 260 230 330 Q235 450 255 590 Q235 610 215 570 Q190 430 195 300 Q200 240 205 285 Z" fill="#3a2418"/>
+  <path d="M195 295 Q185 230 220 195 Q255 170 295 165 Q260 210 245 260 Q238 295 242 330 Q236 360 238 395 Z" fill="#3a2418"/>
+  <path d="M445 295 Q455 230 420 195 Q385 170 345 165 Q380 210 395 260 Q402 295 398 330 Q404 360 402 395 Z" fill="#3a2418"/>
+  <!-- messy strands -->
+  <path d="M225 245 Q250 215 280 230" stroke="#3a2418" stroke-width="6" fill="none" stroke-linecap="round"/>
+  <path d="M365 220 Q395 205 420 235" stroke="#3a2418" stroke-width="6" fill="none" stroke-linecap="round"/>
+  <path d="M285 195 Q310 180 335 190" stroke="#3a2418" stroke-width="5" fill="none" stroke-linecap="round"/>
+  <path d="M210 320 Q205 360 212 400" stroke="#3a2418" stroke-width="5" fill="none" stroke-linecap="round"/>
+  <path d="M430 320 Q435 360 428 400" stroke="#3a2418" stroke-width="5" fill="none" stroke-linecap="round"/>
+  <!-- uneven bangs -->
+  <path d="M220 270 Q255 230 295 245 Q275 260 255 278 Z" fill="#3a2418"/>
+  <path d="M345 238 Q385 228 420 262 Q400 272 375 268 Z" fill="#3a2418"/>
+  <!-- eyes -->
+  <ellipse cx="278" cy="325" rx="13" ry="9" fill="#1a1424"/>
+  <ellipse cx="362" cy="325" rx="13" ry="9" fill="#1a1424"/>
+  <circle cx="282" cy="323" r="4" fill="#fff"/>
+  <circle cx="366" cy="323" r="4" fill="#fff"/>
+  <!-- eyebrows -->
+  <path d="M258 300 Q278 292 298 300" stroke="#3a2418" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <path d="M342 300 Q362 292 382 300" stroke="#3a2418" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <!-- glasses -->
+  <rect x="248" y="312" width="62" height="34" rx="10" fill="none" stroke="#ff5c8a" stroke-width="3"/>
+  <rect x="330" y="312" width="62" height="34" rx="10" fill="none" stroke="#ff5c8a" stroke-width="3"/>
+  <line x1="310" y1="329" x2="330" y2="329" stroke="#ff5c8a" stroke-width="3"/>
+  <!-- nose -->
+  <path d="M320 340 Q313 368 320 382 Q327 368 320 340" fill="#c9a88a"/>
+  <!-- mouth -->
+  <path d="M292 405 Q320 420 348 405" stroke="#8a6a52" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <!-- name -->
+  <text x="320" y="720" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="30" font-weight="800" fill="#f5f5f4">Phyu Mar Win</text>
+  <text x="320" y="755" text-anchor="middle" font-family="Consolas, monospace" font-size="15" letter-spacing="3" fill="#ff5c8a" opacity="0.85">WEB DEVELOPER</text>
+</svg>

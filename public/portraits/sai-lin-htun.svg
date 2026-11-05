@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="800" viewBox="0 0 640 800" role="img" aria-label="Illustrated portrait of Sai Lin Htun">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1a1424"/>
+      <stop offset="1" stop-color="#07080b"/>
+    </linearGradient>
+    <radialGradient id="glow" cx=".5" cy=".35" r=".5">
+      <stop offset="0" stop-color="#ffb020" stop-opacity=".35"/>
+      <stop offset="1" stop-color="#000" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="640" height="800" fill="url(#bg)"/>
+  <rect width="640" height="800" fill="url(#glow)"/>
+  <!-- shoulders / jacket -->
+  <path d="M120 800 L200 560 Q320 500 440 560 L520 800 Z" fill="#1f2330"/>
+  <path d="M250 560 L320 620 L390 560 L360 520 L320 545 L280 520 Z" fill="#c8ff3d" opacity="0.18"/>
+  <!-- neck -->
+  <rect x="285" y="430" width="70" height="90" rx="20" fill="#d7b89a"/>
+  <!-- face -->
+  <ellipse cx="320" cy="330" rx="118" ry="148" fill="#d7b89a"/>
+  <!-- white hair -->
+  <path d="M205 280 Q210 180 320 170 Q430 180 435 280 Q420 230 380 220 Q320 205 260 220 Q220 230 205 280 Z" fill="#f5f5f4"/>
+  <path d="M200 300 Q195 250 230 210 Q260 195 300 190 Q250 230 235 280 Q225 310 230 340 Z" fill="#e8e8e8"/>
+  <path d="M440 300 Q445 250 410 210 Q380 195 340 190 Q390 230 405 280 Q415 310 410 340 Z" fill="#e8e8e8"/>
+  <!-- eyes -->
+  <ellipse cx="275" cy="330" rx="14" ry="9" fill="#1a1424"/>
+  <ellipse cx="365" cy="330" rx="14" ry="9" fill="#1a1424"/>
+  <circle cx="279" cy="328" r="4" fill="#fff"/>
+  <circle cx="369" cy="328" r="4" fill="#fff"/>
+  <!-- eyebrows -->
+  <path d="M255 305 Q275 298 295 305" stroke="#b8b8b8" stroke-width="4" fill="none" stroke-linecap="round"/>
+  <path d="M345 305 Q365 298 385 305" stroke="#b8b8b8" stroke-width="4" fill="none" stroke-linecap="round"/>
+  <!-- nose -->
+  <path d="M320 345 Q312 375 320 390 Q328 375 320 345" fill="#c9a88a"/>
+  <!-- mouth -->
+  <path d="M290 410 Q320 425 350 410" stroke="#8a6a52" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <!-- glasses (boss) -->
+  <rect x="245" y="318" width="60" height="34" rx="8" fill="none" stroke="#ffb020" stroke-width="3"/>
+  <rect x="335" y="318" width="60" height="34" rx="8" fill="none" stroke="#ffb020" stroke-width="3"/>
+  <line x1="305" y1="335" x2="335" y2="335" stroke="#ffb020" stroke-width="3"/>
+  <!-- name -->
+  <text x="320" y="720" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="34" font-weight="800" fill="#f5f5f4">Sai Lin Htun</text>
+  <text x="320" y="755" text-anchor="middle" font-family="Consolas, monospace" font-size="16" letter-spacing="3" fill="#ffb020" opacity="0.85">BIG BOSS</text>
+</svg>

@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="800" viewBox="0 0 640 800" role="img" aria-label="Illustrated portrait of Arca Min">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#10142a"/>
+      <stop offset="1" stop-color="#07080b"/>
+    </linearGradient>
+    <radialGradient id="glow" cx=".5" cy=".35" r=".5">
+      <stop offset="0" stop-color="#8b5cf6" stop-opacity=".35"/>
+      <stop offset="1" stop-color="#000" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="640" height="800" fill="url(#bg)"/>
+  <rect width="640" height="800" fill="url(#glow)"/>
+  <!-- shoulders / jacket -->
+  <path d="M100 800 L195 560 Q320 495 445 560 L540 800 Z" fill="#1b1f2e"/>
+  <path d="M245 560 L320 615 L395 560 L365 520 L320 545 L275 520 Z" fill="#8b5cf6" opacity="0.22"/>
+  <!-- neck -->
+  <rect x="286" y="432" width="68" height="88" rx="22" fill="#d4b08a"/>
+  <!-- face -->
+  <ellipse cx="320" cy="328" rx="112" ry="148" fill="#d4b08a"/>
+  <!-- Korean-style hair: parted, layered, slightly wavy -->
+  <path d="M205 285 Q210 160 320 145 Q430 160 435 285 Q420 210 380 195 Q320 180 260 195 Q220 210 205 285 Z" fill="#0e0a14"/>
+  <path d="M200 300 Q195 230 235 195 Q270 178 310 175 Q265 215 248 265 Q240 295 245 330 Z" fill="#0e0a14"/>
+  <path d="M440 300 Q445 230 405 195 Q370 178 330 175 Q375 215 392 265 Q400 295 395 330 Z" fill="#0e0a14"/>
+  <!-- side part fringe -->
+  <path d="M250 230 Q290 205 330 208 Q360 212 385 230 Q360 222 330 220 Q295 220 265 232 Z" fill="#1a1226"/>
+  <path d="M290 210 Q310 195 335 198 Q320 205 305 212 Z" fill="#2a1f3a"/>
+  <!-- eyebrows -->
+  <path d="M258 302 Q278 294 298 300" stroke="#0e0a14" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+  <path d="M342 300 Q362 294 382 302" stroke="#0e0a14" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+  <!-- glasses (thin, stylish) -->
+  <rect x="250" y="318" width="60" height="34" rx="12" fill="none" stroke="#c8ff3d" stroke-width="2.5"/>
+  <rect x="330" y="318" width="60" height="34" rx="12" fill="none" stroke="#c8ff3d" stroke-width="2.5"/>
+  <line x1="310" y1="335" x2="330" y2="335" stroke="#c8ff3d" stroke-width="2.5"/>
+  <!-- eyes -->
+  <ellipse cx="280" cy="335" rx="12" ry="9" fill="#1a1424"/>
+  <ellipse cx="360" cy="335" rx="12" ry="9" fill="#1a1424"/>
+  <circle cx="283" cy="333" r="4" fill="#fff"/>
+  <circle cx="363" cy="333" r="4" fill="#fff"/>
+  <!-- nose -->
+  <path d="M320 348 Q314 378 320 392 Q326 378 320 348" fill="#b89670"/>
+  <!-- subtle smile -->
+  <path d="M292 408 Q320 422 348 408" stroke="#8a6a52" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <!-- name -->
+  <text x="320" y="720" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="34" font-weight="800" fill="#f5f5f4">Arca Min</text>
+  <text x="320" y="755" text-anchor="middle" font-family="Consolas, monospace" font-size="15" letter-spacing="3" fill="#8b5cf6" opacity="0.85">FULL STACK DEVELOPER</text>
+</svg>

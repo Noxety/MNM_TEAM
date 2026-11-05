@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="800" viewBox="0 0 640 800" role="img" aria-label="Illustrated portrait of Soe Wanna">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0f1a18"/>
+      <stop offset="1" stop-color="#07080b"/>
+    </linearGradient>
+    <radialGradient id="glow" cx=".5" cy=".35" r=".5">
+      <stop offset="0" stop-color="#59e6ff" stop-opacity=".3"/>
+      <stop offset="1" stop-color="#000" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="640" height="800" fill="url(#bg)"/>
+  <rect width="640" height="800" fill="url(#glow)"/>
+  <!-- shoulders -->
+  <path d="M110 800 L200 560 Q320 500 440 560 L530 800 Z" fill="#232733"/>
+  <path d="M240 560 L320 615 L400 560 L370 520 L320 545 L270 520 Z" fill="#59e6ff" opacity="0.2"/>
+  <!-- neck -->
+  <rect x="285" y="430" width="70" height="90" rx="20" fill="#c9a67a"/>
+  <!-- face -->
+  <ellipse cx="320" cy="330" rx="118" ry="145" fill="#c9a67a"/>
+  <!-- short hair -->
+  <path d="M205 290 Q210 200 320 185 Q430 200 435 290 Q420 235 380 220 Q320 205 260 220 Q220 235 205 290 Z" fill="#1a1424"/>
+  <path d="M200 295 Q210 250 240 230 Q270 215 300 212 Q260 245 245 285 Q238 305 242 330 Z" fill="#1a1424"/>
+  <path d="M440 295 Q430 250 400 230 Q370 215 340 212 Q380 245 395 285 Q402 305 398 330 Z" fill="#1a1424"/>
+  <!-- funny eyebrow raise -->
+  <path d="M255 300 Q275 288 295 298" stroke="#1a1424" stroke-width="4" fill="none" stroke-linecap="round"/>
+  <path d="M345 296 Q365 308 385 298" stroke="#1a1424" stroke-width="4" fill="none" stroke-linecap="round"/>
+  <!-- glasses -->
+  <rect x="248" y="318" width="62" height="36" rx="10" fill="none" stroke="#59e6ff" stroke-width="4"/>
+  <rect x="330" y="318" width="62" height="36" rx="10" fill="none" stroke="#59e6ff" stroke-width="4"/>
+  <line x1="310" y1="336" x2="330" y2="336" stroke="#59e6ff" stroke-width="4"/>
+  <circle cx="252" cy="328" r="3" fill="#59e6ff"/>
+  <circle cx="388" cy="328" r="3" fill="#59e6ff"/>
+  <!-- eyes -->
+  <ellipse cx="279" cy="336" rx="11" ry="8" fill="#1a1424"/>
+  <ellipse cx="361" cy="336" rx="11" ry="8" fill="#1a1424"/>
+  <circle cx="282" cy="334" r="3" fill="#fff"/>
+  <circle cx="364" cy="334" r="3" fill="#fff"/>
+  <!-- nose -->
+  <path d="M320 348 Q312 378 320 392 Q328 378 320 348" fill="#b08960"/>
+  <!-- big grin -->
+  <path d="M285 412 Q320 445 355 412" stroke="#8a6a52" stroke-width="4" fill="none" stroke-linecap="round"/>
+  <path d="M290 418 Q320 438 350 418" fill="#fff" opacity="0.6"/>
+  <!-- name -->
+  <text x="320" y="720" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="34" font-weight="800" fill="#f5f5f4">Soe Wanna</text>
+  <text x="320" y="755" text-anchor="middle" font-family="Consolas, monospace" font-size="15" letter-spacing="3" fill="#59e6ff" opacity="0.85">SENIOR BACKEND LEAD</text>
+</svg>
